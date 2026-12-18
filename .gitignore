@@ -1,0 +1,9 @@
+# داده‌های تولیدشده و حساس — کامیت نمی‌شن
+config.json
+bin/
+logs/
+work/
+sub/
+__pycache__/
+*.pyc
+*.session

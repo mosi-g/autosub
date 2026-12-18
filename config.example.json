@@ -1,0 +1,35 @@
+{
+  "max_repos": 100,
+  "active_days": 30,
+  "search_queries": [
+    "v2ray config",
+    "vless config",
+    "free proxy config subscription",
+    "v2ray subscription",
+    "xray config"
+  ],
+  "tarball_max_mb": 30,
+  "file_max_mb": 6,
+  "max_links": 10000,
+  "probe_workers": 8,
+  "stability_rounds": 5,
+  "stability_candidates": 600,
+  "country_quota": {
+    "TR": 34,
+    "US": 33,
+    "DE": 33
+  },
+  "output_count": 100,
+  "geoip_db": "/root/autosub/bin/dbip-country-lite.mmdb",
+  "dl_token": "<your-dl-token>",
+  "tcp_precheck_timeout": 2.0,
+  "pin_timeout": 3.0,
+  "test_timeout": 6,
+  "udp_timeout": 4,
+  "sub_token": "<your-sub-token>",
+  "serve_port": 8889,
+  "public_base": "https://configtester.mosikh98.icu",
+  "cert_fullchain": "/root/cert/configtester.mosikh98.icu/fullchain.pem",
+  "cert_key": "/root/cert/configtester.mosikh98.icu/privkey.pem",
+  "min_tcp_ms_ok": 3000
+}
